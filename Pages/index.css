@@ -1,0 +1,28 @@
+@font-face {
+    font-family: "Cardinel";
+    src: url("../Assets/CardinelDemo.otf") format("opentype");
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+:root {
+    --HeaderColor: #33303D;
+    --font-size: 16px;
+}
+
+.contrail-one-regular {
+    font-family: "Contrail One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+h1 {
+    font-family: Cardinel, serif;
+    color: var(--HeaderColor);
+    font-size: 90px;
+}
+
+p {
+    font-family: "Contrail One", sans-serif;
+}
